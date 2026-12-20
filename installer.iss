@@ -1,13 +1,13 @@
 ; ============================================================
-;  PurgeKit v3.8.1 — Inno Setup Installer Script
+;  PurgeKit v3.8.2 — Inno Setup Installer Script
 ;  MIT License — TeamExyKings
-;  GitHub: https://github.com/yashwanthramsomireddy/PurgeKit
+;  GitHub: https://github.com/yashwanthramsomireddy/Purge-Kit
 ; ============================================================
 
 #define MyAppName      "PurgeKit"
-#define MyAppVersion   "3.8.1"
+#define MyAppVersion   "3.8.2"
 #define MyAppPublisher "TeamExyKings"
-#define MyAppURL       "https://github.com/yashwanthramsomireddy/PurgeKit"
+#define MyAppURL       "https://github.com/yashwanthramsomireddy/Purge-Kit"
 #define MyAppExeName   "PurgeKit.exe"
 #define MyAppAuthor    "Yashwanth Ram Somireddy"
 

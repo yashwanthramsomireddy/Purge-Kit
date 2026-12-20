@@ -4,13 +4,13 @@
 
 **Free, open-source Windows temp & cache cleaner**
 
-![Version](https://img.shields.io/badge/Version-3.8.1-orange.svg)
+![Version](https://img.shields.io/badge/Version-3.8.2-orange.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-blue.svg)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-yellow.svg)
 ![Built with](https://img.shields.io/badge/Built%20with-CustomTkinter-purple.svg)
 
-[⬇ Download](#download) · [📋 Changelog](CHANGELOG.md) · [🐛 Report Bug](https://github.com/yashwanthramsomireddy/PurgeKit/issues) · [💛 Donate](#donate)
+[⬇ Download](#download) · [📋 Changelog](CHANGELOG.md) · [🐛 Report Bug](https://github.com/yashwanthramsomireddy/Purge-Kit/issues) · [💛 Donate](#donate)
 
 </div>
 
@@ -131,9 +131,9 @@ English, Tamil, Hindi, Telugu, Kannada, Malayalam, Marathi, Bengali, Gujarati, P
 | File | Description |
 |---|---|
 | `PurgeKit.exe` | Portable — just double-click and run |
-| `Setup_PurgeKit_v3.8.1.exe` | Windows installer — Start Menu + Desktop shortcut + uninstall |
+| `Setup_PurgeKit_v3.8.2.exe` | Windows installer — Start Menu + Desktop shortcut + uninstall |
 
-👉 **[Get latest release](https://github.com/yashwanthramsomireddy/PurgeKit/releases)**
+👉 **[Get latest release](https://github.com/yashwanthramsomireddy/Purge-Kit/releases)**
 
 > Requires **Windows 10 or 11** with administrator privileges.
 
@@ -143,8 +143,8 @@ English, Tamil, Hindi, Telugu, Kannada, Malayalam, Marathi, Bengali, Gujarati, P
 
 ```bash
 # 1. Clone
-git clone https://github.com/yashwanthramsomireddy/PurgeKit.git
-cd PurgeKit
+git clone https://github.com/yashwanthramsomireddy/Purge-Kit.git
+cd Purge-Kit
 
 # 2. Install dependencies
 pip install customtkinter Pillow pystray winotify matplotlib pyinstaller
@@ -170,7 +170,7 @@ build.bat
 ## 📁 Project Structure
 
 ```
-PurgeKit/
+Purge-Kit/
 ├── PurgeKit.py              ← Main app — all UI panels (3200+ lines)
 ├── generate_icon.py         ← Icon generator
 ├── build.bat                ← PyInstaller build script
@@ -213,6 +213,7 @@ PurgeKit/
 - [x] v3.7.1 — Bug fixes: subfolder error, A6 path, log version, Store popup
 - [x] v3.8 — Real settings lock, UI always resets after purge, log file fixed, verified downloads, defaults on every launch, Start Menu + Recycle Bin shortcut
 - [x] v3.8.1 — Tray icon for silent runs, Junk Scan tab locked during purges, installer folder choice + in-place upgrade
+- [x] v3.8.2 — Project moved to the Purge-Kit repository; update checker and every link point to it
 - [ ] v4.0 — Full background/tray mode, portable mode, multi-language installer
 - [ ] v4.1 — Secure delete (DoD 3-pass), disk health check
 - [ ] v4.2 — PDF report export, run history analytics
@@ -253,6 +254,6 @@ MIT License — free to use, modify, and distribute.
 
 **Built with ❤️ by [Yashwanth Ram Somireddy](https://linkedin.com/in/yashwanth-ram-somireddy-15121b215), Chennai, India**
 
-**[TeamExyKings](https://teamexykings.in) · [GitHub](https://github.com/yashwanthramsomireddy/PurgeKit)**
+**[TeamExyKings](https://teamexykings.in) · [GitHub](https://github.com/yashwanthramsomireddy/Purge-Kit)**
 
 </div>

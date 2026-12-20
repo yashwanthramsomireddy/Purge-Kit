@@ -1,7 +1,7 @@
 # PurgeKit — Project Documentation
 **Version:** 3.6 | **License:** MIT | **Author:** Yashwanth Ram Somireddy
 **Brand:** TeamExyKings | **Location:** Chennai, India
-**GitHub:** https://github.com/yashwanthramsomireddy/PurgeKit
+**GitHub:** https://github.com/yashwanthramsomireddy/Purge-Kit
 **Donate:** https://www.paypal.com/paypalme/yash92duster | https://razorpay.me/@yashwanthramsomireddy
 
 ---
@@ -303,9 +303,9 @@ build.bat   →  dist/PurgeKit.exe
 
 | Resource | URL |
 |---|---|
-| GitHub | https://github.com/yashwanthramsomireddy/PurgeKit |
-| Releases | https://github.com/yashwanthramsomireddy/PurgeKit/releases |
-| Issues | https://github.com/yashwanthramsomireddy/PurgeKit/issues |
+| GitHub | https://github.com/yashwanthramsomireddy/Purge-Kit |
+| Releases | https://github.com/yashwanthramsomireddy/Purge-Kit/releases |
+| Issues | https://github.com/yashwanthramsomireddy/Purge-Kit/issues |
 | Donate (PayPal) | https://www.paypal.com/paypalme/yash92duster |
 | Donate (Razorpay) | https://razorpay.me/@yashwanthramsomireddy |
 | winget | https://aka.ms/getwinget |

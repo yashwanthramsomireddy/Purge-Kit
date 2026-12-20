@@ -1,5 +1,5 @@
 """
-PurgeKit v3.8.1 — Log Manager
+PurgeKit v3.8.2 — Log Manager
 MIT License — TeamExyKings
 Saves logs to: Downloads/PurgeKit/Logs/PurgeKit_YYYYMMDD_HHMMSS.txt
 """
@@ -8,12 +8,12 @@ import os
 import datetime
 import platform
 
-GITHUB_URL   = "https://github.com/yashwanthramsomireddy/PurgeKit"
+GITHUB_URL   = "https://github.com/yashwanthramsomireddy/Purge-Kit"
 AUTHOR_NAME  = "Yashwanth Ram Somireddy"
 AUTHOR_LOC   = "Chennai, India"
 AUTHOR_BRAND = "TeamExyKings"
 # Fallback only: the app passes its own APP_VERSION into write_log(version=...)
-APP_VERSION  = "3.8.1"
+APP_VERSION  = "3.8.2"
 
 def get_log_dir():
     log_dir = os.path.join(os.path.expanduser("~"), "Downloads", "PurgeKit", "Logs")

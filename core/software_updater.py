@@ -1,7 +1,7 @@
 """
 PurgeKit v3.5.1 — Software Updater
 MIT License — TeamExyKings
-GitHub: https://github.com/yashwanthramsomireddy/PurgeKit
+GitHub: https://github.com/yashwanthramsomireddy/Purge-Kit
 
 Downloads installers directly from official vendor URLs (via winget manifest).
 User installs manually — we never execute anything silently.

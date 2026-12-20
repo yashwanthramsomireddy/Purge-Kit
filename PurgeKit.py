@@ -1,7 +1,7 @@
 """
 PurgeKit v3.1
 MIT License — TeamExyKings
-GitHub: https://github.com/yashwanthramsomireddy/PurgeKit
+GitHub: https://github.com/yashwanthramsomireddy/Purge-Kit
 Built with love by Yashwanth Ram Somireddy, Chennai, India
 
 Fixes in v3.1:
@@ -63,8 +63,8 @@ from core.software_updater import (is_winget_available, get_upgradeable_apps,
                                     open_in_folder)
 from ui.themes         import get_theme
 
-APP_VERSION  = "3.8.1"
-GITHUB_URL   = "https://github.com/yashwanthramsomireddy/PurgeKit"
+APP_VERSION  = "3.8.2"
+GITHUB_URL   = "https://github.com/yashwanthramsomireddy/Purge-Kit"
 AUTHOR_NAME  = "Yashwanth Ram Somireddy"
 AUTHOR_LOC   = "Chennai, India"
 AUTHOR_BRAND = "TeamExyKings"
@@ -2944,7 +2944,7 @@ class PurgeKitApp(ctk.CTk):
 
         if not dl_url:
             import webbrowser
-            webbrowser.open("https://github.com/yashwanthramsomireddy/PurgeKit/releases")
+            webbrowser.open(f"{GITHUB_URL}/releases")
             return
 
         if not is_frozen():
@@ -2954,7 +2954,7 @@ class PurgeKitApp(ctk.CTk):
                 "Update",
                 f"Auto-install works only with the compiled .exe version.\n\n"
                 f"Please download v{ver} manually from GitHub.")
-            webbrowser.open("https://github.com/yashwanthramsomireddy/PurgeKit/releases")
+            webbrowser.open(f"{GITHUB_URL}/releases")
             return
 
         # Confirm
@@ -3020,8 +3020,7 @@ class PurgeKitApp(ctk.CTk):
                         text="  ❌  Could not apply update. Please install manually.",
                         text_color=th["error"])
                     import webbrowser
-                    webbrowser.open(
-                        "https://github.com/yashwanthramsomireddy/PurgeKit/releases")
+                    webbrowser.open(f"{GITHUB_URL}/releases")
                 self.after(0, _apply_fail)
 
         threading.Thread(target=_download, daemon=True).start()

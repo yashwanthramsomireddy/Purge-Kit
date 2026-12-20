@@ -4,6 +4,19 @@ Format: `## [version] - date | highlights`
 
 ---
 
+## [3.8.2] - 2026-11-09
+
+### Changed
+- **Repository moved to <https://github.com/yashwanthramsomireddy/Purge-Kit>.** Every link now points there: the repository button in the **About** tab, the "Update available" banner and its download fallbacks, the GitHub line in log-file headers, the app URL shown by the installer (Windows → Apps), the README, the project docs and the Social Kit.
+- **Update checker now reads releases from `Purge-Kit`.** A new version is detected when the latest release there has a tag such as `v3.8.2` and a file attached named exactly `PurgeKit.exe`.
+- The repository address now lives in one constant per module (`GITHUB_URL`, and `GITHUB_REPO` in `core/updater.py`), so a future move is a one-line change.
+- `APP_VERSION`, `CURRENT_VERSION`, `installer.iss`, `build.bat` and the README badge → `3.8.2`.
+
+### Note
+- Copies of v3.8.1 and older still check the previous repository address for updates.
+
+---
+
 ## [3.8.1] - 2026-10-04
 
 ### Added

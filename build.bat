@@ -1,13 +1,13 @@
 @echo off
 :: ============================================================
-::  PurgeKit v3.8.1 — Build Script
+::  PurgeKit v3.8.2 — Build Script
 ::  Run from the PurgeKit folder in a normal CMD window
 ::  Do NOT run as Administrator
 :: ============================================================
 
 echo.
 echo  ============================================================
-echo    PurgeKit v3.8.1 — Build
+echo    PurgeKit v3.8.2 — Build
 echo    TeamExyKings
 echo  ============================================================
 echo.
